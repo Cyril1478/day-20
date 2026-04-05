@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript Functions</title>
+</head>
+<body>
+    <h1>Function in JavaScript</h1>
+    <div id="one"></div>
+    <div id="two"></div>
+    <div id="three"></div>
+    <div id="four"></div>
+    <div id="five"></div>
+    <div id="six"></div>
+    <div id="seven"></div>
+    <div id="eight"></div>
+    <div id="nine"></div>
+
+    <script>
+        function printHello() {
+            document.getElementById("one").innerHTML = "Hello JavaScript";
+        }
+        function surname() {
+            document.getElementById("two").innerHTML = "Obigba";
+        }
+        function printNumber(num) {
+            document.getElementById("three").innerHTML = num;
+        }
+        function greet(name) {
+            document.getElementById("four").innerHTML = "Hello," + name;
+        }
+        function compareNumbers(a, b) {
+            let largest = a > b ? a : b;
+            let smallest = a < b ? a : b;
+            document.getElementById("five").innerHTML = "Largest: " + largest + "<br>" + "Smallest: " + smallest;
+        }
+        function trapeziumArea(a, b, h) {
+            let area = 0.5 * (a + b) * h;
+            document.getElementById("six").innerHTML = "Area = " + area;
+        }
+        function celsiusToFahrenheit(celsius) {
+            let fahrenheit = (celsius * 9/5) + 32;
+            document.getElementById("seven").innerHTML = fahrenheit;
+        }
+        function gramToKilogram(gram) {
+            let kg = gram / 1000;
+            document.getElementById("eight").innerHTML = kg + "kg";
+        }
+        function checkNumber(num) {
+            if (num > 0){
+            document.getElementById("nine").innerHTML = "positive";
+                } else if (num < 0) {
+            document.getElementById("nine").innerHTML = "Negative";
+                } else {   
+            document.getElementById("nine").innerHTML = "zero";
+                }
+        }
+        
+        
+
+        printHello();
+        surname();
+        printNumber(100);
+        greet(" Sir Ohore4luv");
+        compareNumbers(5, 7);
+        trapeziumArea(8, 12, 10);
+        celsiusToFahrenheit(50);
+        gramToKilogram(5000);
+        checkNumber (-999)
+    </script>
+</body>
+</html>
